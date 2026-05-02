@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+debug_masks/
+saved_frames/
+extracted_frames/
+downloads/
+_analyze/frames/
+_analyze/annotated/
+_analyze/*.jsonl
+runs/

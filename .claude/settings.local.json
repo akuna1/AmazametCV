@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "PowerShell(ls \"C:\\\\msys64\\\\clang64\\\\bin\" | Where-Object {$_.Name -match \"py\"} | Select-Object Name | head)",
+      "Read(//c/Windows/**)",
+      "Bash(ls /c/Python*)",
+      "Bash(\"/c/Program Files/Python312/Scripts/pip.exe\" install -r \"D:\\\\Downloads\\\\otomasyon-main\\\\requirements.txt\")",
+      "Bash(\"/c/Program Files/Python312/Scripts/pip.exe\" --version)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Python312\\\\Scripts\\\\pip.exe\" --version 2>&1)",
+      "Bash(pacman -Ss python-pip)"
+    ]
+  }
+}

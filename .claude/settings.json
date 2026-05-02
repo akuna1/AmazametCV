@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(python main.py --input SonotrodCropped.mp4 --no-display --export-jsonl _analyze/sonotrod_v5.jsonl)",
+      "Bash(python _analyze/feasibility.py _analyze/sonotrod_v5.jsonl)",
+      "Bash(python main.py --input outputRP.mp4 --no-display --export-jsonl _analyze/outputrp_v5.jsonl)",
+      "Bash(python _analyze/feasibility.py _analyze/outputrp_v5.jsonl)"
+    ]
+  }
+}
